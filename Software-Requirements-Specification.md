@@ -1,16 +1,14 @@
-# Software Requirements Specification
-
 ## Table of Contents  
-### [1. INTRODUCTION](#intro)  
+#### [1. INTRODUCTION](#intro)  
 * [1.1 Purpose](#purpose) 
 * [1.2 Vision Statement](#visionstatement)  
 * [1.3 Glossary](#glossary)
  
-### [2. OVERALL DESCRIPTION](#overalldesc)  
+#### [2. OVERALL DESCRIPTION](#overalldesc)  
 * [2.1 Product Perspective](#productperspective) 
 * [2.2 Development Methodology](#developmentmethodology)  
 
-### [3. REQUIREMENTS SPECIFICATION](#reqspe) 
+#### [3. REQUIREMENTS SPECIFICATION](#reqspe) 
 * [3.1 External Interface Requirements](#exintreq) 
 * [3.1.1 User Interfaces](#userinterfaces) 
 * [3.1.2 Hardware Interfaces](#hardwareinterfaces) 
@@ -20,7 +18,7 @@
 * [3.2.1 Product Functions](#productfunctions)
 * [3.2.2 Use Case Diagram](#usecasedia)
 
-### [Architecture](#arc) 
+#### [4. ARCHITECTURE](#arc) 
 
 <a name="intro"/>
 
@@ -174,7 +172,7 @@ There are no external communication interface requirements.
 
 <a name="arc"/>
 
-## Architecture
+## 4. ARCHITECTURE
 
 **Database:** SQL Server
 
