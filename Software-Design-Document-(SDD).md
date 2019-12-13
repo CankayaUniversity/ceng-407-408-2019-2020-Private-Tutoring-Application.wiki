@@ -1,31 +1,48 @@
-# Table of Contents
+### Table of Contents
 
 1. INTRODUCTION
+
 1.1. Purpose
+
 1.2. Scope of Project
+
 1.3. Glossary
+
 1.4. Overview of Document
+
 1.5. Motivation
 
 2. DEPLOYMENT DIAGRAM
+
 2.1. MsSQL
+
 2.2. ASP.NET
+
 2.3. C#
+
 2.4. HTML CSS JS
 
 3. SYSTEM ARCHITECTURE
+
 3.1. Architectural Design
+
 3.1.1. User
+
 3.1.2. Teacher
 
 4. DATABASE DESIGN
+
 4.1. Exam Database
+
 4.1.1. Tables
+
 4.2. Database Diagram
+
 4.3. Activity Diagram
+
 4.4. UML Class Diagram
 
-INTERFACE DESIGN
+5. INTERFACE DESIGN
 
 REFERENCES
 
