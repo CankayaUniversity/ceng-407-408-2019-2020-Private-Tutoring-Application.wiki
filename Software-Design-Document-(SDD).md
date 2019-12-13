@@ -73,9 +73,16 @@ We needed such a platform when we wanted to take private lessons from the course
 
 # 2. DEPLOYMENT DIAGRAM
 ## 2.1. MsSQL
+Ms – SQL is a relational web hosting database that is used to store website information. It is capable to update the data, and delete the records.
+
 ## 2.2. ASP.NET
+An open source, server-side web application framework which is a subset of the .NET Framework that focuses specifically on building the web application, websites, and web services.
+
 ## 2.3. C#
+C# is an object-oriented programming language from Microsoft that aims to combine the computing power of C++
+
 ## 2.4. HTML CSS JS
+HTML is used to design contents. CSS is used to determine the style of the ASP.NET page. JavaScript is used for behavior such as a timer to provide security.
 
 # 3. SYSTEM ARCHITECTURE
 ## 3.1. Architectural Design
