@@ -293,3 +293,9 @@ Events Flow:
 ![UML Class Diagram 3](https://user-images.githubusercontent.com/48491124/70816943-91409f80-1de1-11ea-9e37-6bee631146f8.png)
 
 # 5. INTERFACE DESIGN
+
+![create course](https://user-images.githubusercontent.com/56114847/70831919-de823880-1e04-11ea-91ab-4e5b23ec02c0.PNG)
+
+![main page](https://user-images.githubusercontent.com/56114847/70831921-de823880-1e04-11ea-82aa-0ffe17983800.PNG)
+
+![profile](https://user-images.githubusercontent.com/56114847/70831923-df1acf00-1e04-11ea-9d4f-15e3c1a37276.PNG)
