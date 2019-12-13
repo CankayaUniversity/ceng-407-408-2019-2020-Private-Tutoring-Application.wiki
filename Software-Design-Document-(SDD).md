@@ -1,0 +1,141 @@
+# Table of Contents
+
+1. INTRODUCTION
+1.1. Purpose
+1.2. Scope of Project
+1.3. Glossary
+1.4. Overview of Document
+1.5. Motivation
+
+2. DEPLOYMENT DIAGRAM
+2.1. MsSQL
+2.2. ASP.NET
+2.3. C#
+2.4. HTML CSS JS
+
+3. SYSTEM ARCHITECTURE
+3.1. Architectural Design
+3.1.1. User
+3.1.2. Teacher
+
+4. DATABASE DESIGN
+4.1. Exam Database
+4.1.1. Tables
+4.2. Database Diagram
+4.3. Activity Diagram
+4.4. UML Class Diagram
+
+INTERFACE DESIGN
+
+REFERENCES
+
+
+# 1. INTRODUCTION
+## 1.1. Purpose
+The aim of our project is to create a platform to meet teachers who provide private lessons and students who want to take private lessons. Our target audience is students who want to take private lessons and teachers who want to give private lessons. the target audience will be able to use this platform to provide private lesson interaction. In this platform we will be able to see which students want to take which courses and which teachers are teaching which courses. Students will also be able to see in which districts the teachers who are giving the courses they want can give lectures so that they can easily reach and meet. The main purpose of this project is to meet people who want to take and give private lessons safely and quickly. This software document includes class diagram, activity diagram, system architecture and motivation.
+
+## 1.2. Scope of Project
+It is a web project that includes people who want to take private lessons and who want to take private lessons. We realize that time is one of the most important things for users. Users hope to reach the page quickly, users who can not get what they want in terms of speed will not want to visit the site again. At the same time, if more than one user wanted to connect to the site at the same time, our site would lose serious speed. But with ADO.Net we overcome these problems. With ADO.Net, we are able to quickly make connections with the database and withdraw data. This project table, user, courses, calendar and so on. will use a database that contains all the necessary information. Details of database tables are described in this document.
+We use MVC, an architectural software, to determine how to allocate responsibilities on the code for our web project. In the classical understanding, all the information drawn from the database, the piece of code that holds this information and the pieces of code that make up the texts on the screen are together. In addition, when we want to change an information on the screen, the tasks performed by the save button are always in a combination of the codes that take the text from the screen and convert it to a code and save it in the database. We solve this with MVC.
+There are admin and user in our project. Users are divided into two groups as taking courses and giving courses. If the user is not yet registered in the system, he cannot fully access the site. After the user becomes a member of the system, the user enters the system with the member name and password of his choice. The administrator makes the necessary approvals from the back and presents the updated data to the users. The registered user can select data from the system according to the updated data and create data. When the user exits the system can exit.
+
+## 1.3. Glossary
+## 1.4. Overview of Document
+This chapter provides information about the general items of the documentation.
+In section 1, we explained the general purpose of the project and its target audience. we gave information about the general tools used in the project.
+In the second section, we explained the scope of the project with whom and how it interacted and the interaction of the tools with the user during this interaction process.
+In the 3rd section, the terms we use in the documentation have a dictionary meaning.
+In section 4, we talked about the general factors that led us to make this project. We also explained our main sources of motivation.
+In the 5th section, we talked about the general architectural structure of the project. These are divided into three parts as database, interface and cod part separately.
+7th, 8th and 9th sections we talked about class, activity and use case diagrams.
+In the 10th section, we explained the interface design by supporting it with visuals.
+
+## 1.5. Motivation
+We ara a group of senior students in computer engineering department. Our main motivation in choosing this project is our search for solutions to some problems in our student life.
+We needed such a platform when we wanted to take private lessons from the courses we failed. We encountered brochures distributed by teachers who wanted to give private lessons in our school. We witnessed that teachers who want to give private lessons have problems finding students. We took such a step to solve this problem. When we talked to our group friends, we decided that this was a big problem and we had to develop a project that solves this problem. We learned how to develop this system in web development.
+
+# 2. DEPLOYMENT DIAGRAM
+## 2.1. MsSQL
+## 2.2. ASP.NET
+## 2.3. C#
+## 2.4. HTML CSS JS
+
+# 3. SYSTEM ARCHITECTURE
+## 3.1. Architectural Design
+### 3.1.1. All User
+All users
+Name: All users: Student and teacher
+Type: Web page
+Note: The user must log in to access the personal login page. The user can login to the system with their chosen username and password. After login, you will be redirected to the homepage. On the Homepage the user can view his own calendar. At the top of the main page, there is a search button, course schedule editing button, profile and notification buttons. It can also provide information from the top-rated and interested parts on the left side. When the user enters the search section, the page is divided into two sections. Filter options are available for searching on the left side. On the right side there are photographs, names, surnames and brief summaries of various teachers. Clicking on the short teacher information will lead you to a new page that gives detailed information of the teacher. This page includes the teacher's curriculum, the teacher's CV, the teacher's rating, the photo, and the comments about the teacher. In addition, the user who wants to take courses in the same page can see which courses the teacher gives. By selecting the empty parts above the syllabus, he / she can send a request to the teacher that s / he wants to take the syllabus. The teacher can see these requests on the notifications page by clicking the notifications button on the main page. From the notifications page, you can see the information of the people who send requests and communicate with the same people. It can also approve or reject incoming requests.
+
+Operations:
+Introduction (), View Timetable (), View Personal Information (), Set Schedule ()
+These four operations are common to user types.
+Name: Introduction ()
+Prerequisite: All information about users comes from the database.
+Post condition: The user can view the course schedule and personal information. Can set personal information and syllabus.
+Exception Path: If the information, user name and password or click on the log out button.
+Flow of events:
+1) User opens Private Tutoring Application website.
+2) User clicks the input button.
+3) The system logs on.
+
+Name: View Personal Information ()
+Prerequisite: Introduction to the system.
+Final condition: The user can see personal information.
+Exception Path: None
+Events Flow:
+When the user logs in to the system, they can see personal information on my profile page.
+Name: View Course Calendar ()
+Prerequisite: Login to the system.
+After the condition: The user can see the syllabus.
+Exception way: None
+
+Events Flow:
+When the user enters the system, he can see the syllabus on the main page.
+
+Name: Set Schedule ()
+Prerequisite: Access the Edit page
+Post-Condition: The user can update the syllabus.
+Exception Path: None
+
+Events Flow:
+1) The user clicks the edit schedule button on the main page.
+2) Makes necessary updates on the opened page.
+3) Save by clicking the Save button.
+
+### 3.1.2. Teacher
+Name: Request to Open a Course ()
+
+Pre-condition: Login to the system and enter all the necessary information about the course.
+Post-requisite: The teacher makes a request for a course.
+Exception Path: If the teacher has already been required for this lesson, or clicks to the cancel button.
+Flow of events:
+1) Teacher clicks the profile button on the home page.
+2) After accessing the profile page, click the create course button.
+3) Complete the necessary information for the course and click the save button.
+4) The system goes to the request to open the course.
+
+### 3.1.2. Student
+Name: Request to Take Courses ()
+Pre-condition: Login to the system and make the necessary choices related to the course.
+Post-condition: The student requests for a course.
+Exception Path: If the student has already been required for this lesson, or clicks to the cancel button.
+
+Events Flow:
+1) The student searches for the desired course or teacher in the search button on the homepage.
+2) In the page that opens, it filters the courses or clicks on the teacher profile.
+3) According to the profile page of the teacher, according to the courses given in the course schedule of the teacher, he / she sends a request according to his wish.
+4) According to the request, the course can take or not.
+
+# 4. DATABASE DESIGN
+## 4.1. Exam Database
+### 4.1.1. Tables
+## 4.2. Database Diagram
+## 4.3. Activity Diagram
+
+<img width="1077" alt="Ekran Resmi 2019-12-13 17 47 19" src="https://user-images.githubusercontent.com/48296116/70831417-957db480-1e03-11ea-8257-940711c1ac09.png">
+
+## 4.4. UML Class Diagram
+
+# 5. INTERFACE DESIGN
