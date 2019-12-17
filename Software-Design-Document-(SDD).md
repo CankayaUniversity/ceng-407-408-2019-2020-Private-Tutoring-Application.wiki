@@ -1,60 +1,55 @@
 ### Table of Contents
 
-1. INTRODUCTION
+#### [1. INTRODUCTION](#intro)  
 
-1.1. Purpose
+* [1.1. Purpose](#purpose)
+* [1.2. Scope of Project](#scope)
+* [1.3. Glossary](#glossary)
+* [1.4. Overview of Document](#overview)
+* [1.5. Motivation](#motivation)
 
-1.2. Scope of Project
+#### [2. DEPLOYMENT DIAGRAM](#deployment)
 
-1.3. Glossary
+* [2.1. MsSQL](#mssql)
+* [2.2. ASP.NET](#asp)
+* [2.3. C#](#c)
+* [2.4. HTML CSS JS](#html)
 
-1.4. Overview of Document
+#### [3. SYSTEM ARCHITECTURE](#sysarc)
 
-1.5. Motivation
+* [3.1. Architectural Design](#arcdes)
+* [3.1.1. User](#user)
+* [3.1.2. Teacher](#teacher)
+* [3.1.3. Student](#student)
 
-2. DEPLOYMENT DIAGRAM
+#### [4. DATABASE DESIGN](#databasedes)
 
-2.1. MsSQL
+* [4.1. Exam Database](#exdata)
+* [4.1.1. Tables](#tables)
+* [4.2. Database Diagram](#databasedia)
+* [4.3. Activity Diagram](#activi)
+* [4.4. UML Class Diagram](#uml)
 
-2.2. ASP.NET
-
-2.3. C#
-
-2.4. HTML CSS JS
-
-3. SYSTEM ARCHITECTURE
-
-3.1. Architectural Design
-
-3.1.1. User
-
-3.1.2. Teacher
-
-4. DATABASE DESIGN
-
-4.1. Exam Database
-
-4.1.1. Tables
-
-4.2. Database Diagram
-
-4.3. Activity Diagram
-
-4.4. UML Class Diagram
-
-5. INTERFACE DESIGN
-
-REFERENCES
-
+#### [5. INTERFACE DESIGN](#interface)
+#### [6. REFERENCES](#ref)
+#   
+<a name="intro"/>
 
 # 1. INTRODUCTION
+
+<a name="purpose"/>
+
 ## 1.1. Purpose
 The aim of our project is to create a platform to meet teachers who provide private lessons and students who want to take private lessons. Our target audience is students who want to take private lessons and teachers who want to give private lessons. the target audience will be able to use this platform to provide private lesson interaction. In this platform we will be able to see which students want to take which courses and which teachers are teaching which courses. Students will also be able to see in which districts the teachers who are giving the courses they want can give lectures so that they can easily reach and meet. The main purpose of this project is to meet people who want to take and give private lessons safely and quickly. This software document includes class diagram, activity diagram, system architecture and motivation.
+
+<a name="scope"/>
 
 ## 1.2. Scope of Project
 It is a web project that includes people who want to take private lessons and who want to take private lessons. We realize that time is one of the most important things for users. Users hope to reach the page quickly, users who can not get what they want in terms of speed will not want to visit the site again. At the same time, if more than one user wanted to connect to the site at the same time, our site would lose serious speed. But with ADO.Net we overcome these problems. With ADO.Net, we are able to quickly make connections with the database and withdraw data. This project table, user, courses, calendar and so on. will use a database that contains all the necessary information. Details of database tables are described in this document.
 We use MVC, an architectural software, to determine how to allocate responsibilities on the code for our web project. In the classical understanding, all the information drawn from the database, the piece of code that holds this information and the pieces of code that make up the texts on the screen are together. In addition, when we want to change an information on the screen, the tasks performed by the save button are always in a combination of the codes that take the text from the screen and convert it to a code and save it in the database. We solve this with MVC.
 There are admin and user in our project. Users are divided into two groups as taking courses and giving courses. If the user is not yet registered in the system, he cannot fully access the site. After the user becomes a member of the system, the user enters the system with the member name and password of his choice. The administrator makes the necessary approvals from the back and presents the updated data to the users. The registered user can select data from the system according to the updated data and create data. When the user exits the system can exit.
+
+<a name="glossary"/>
 
 ## 1.3. Glossary
 
@@ -68,6 +63,8 @@ There are admin and user in our project. Users are divided into two groups as ta
 | SDD (Software Design Document) | Description that is written for the software product. |
 | UML Diagram | It is a collection of methods that determine and explain how software system is modeled. |
 
+<a name="overview"/>
+
 ## 1.4. Overview of Document
 This chapter provides information about the general items of the documentation.
 In section 1, we explained the general purpose of the project and its target audience. we gave information about the general tools used in the project.
@@ -78,25 +75,46 @@ In the 5th section, we talked about the general architectural structure of the p
 7th, 8th and 9th sections we talked about class, activity and use case diagrams.
 In the 10th section, we explained the interface design by supporting it with visuals.
 
+<a name="motivation"/>
+
 ## 1.5. Motivation
 We ara a group of senior students in computer engineering department. Our main motivation in choosing this project is our search for solutions to some problems in our student life.
 We needed such a platform when we wanted to take private lessons from the courses we failed. We encountered brochures distributed by teachers who wanted to give private lessons in our school. We witnessed that teachers who want to give private lessons have problems finding students. We took such a step to solve this problem. When we talked to our group friends, we decided that this was a big problem and we had to develop a project that solves this problem. We learned how to develop this system in web development.
 
+<a name="deployment"/>
+
 # 2. DEPLOYMENT DIAGRAM
+
+<a name="mssql"/>
+
 ## 2.1. MsSQL
 Ms – SQL is a relational web hosting database that is used to store website information. It is capable to update the data, and delete the records.
+
+<a name="asp"/>
 
 ## 2.2. ASP.NET
 An open source, server-side web application framework which is a subset of the .NET Framework that focuses specifically on building the web application, websites, and web services.
 
+<a name="c"/>
+
 ## 2.3. C#
 C# is an object-oriented programming language from Microsoft that aims to combine the computing power of C++
+
+<a name="html"/>
 
 ## 2.4. HTML CSS JS
 HTML is used to design contents. CSS is used to determine the style of the ASP.NET page. JavaScript is used for behavior such as a timer to provide security.
 
+<a name="sysarc"/>
+
 # 3. SYSTEM ARCHITECTURE
+
+<a name="arcdes"/>
+
 ## 3.1. Architectural Design
+
+<a name="user"/>
+
 ### 3.1.1. All User
 All users
 Name: All users: Student and teacher
@@ -139,6 +157,8 @@ Events Flow:
 2) Makes necessary updates on the opened page.
 3) Save by clicking the Save button.
 
+<a name="teacher"/>
+
 ### 3.1.2. Teacher
 Name: Request to Open a Course ()
 
@@ -150,6 +170,8 @@ Flow of events:
 2) After accessing the profile page, click the create course button.
 3) Complete the necessary information for the course and click the save button.
 4) The system goes to the request to open the course.
+
+<a name="student"/>
 
 ### 3.1.2. Student
 Name: Request to Take Courses ()
@@ -163,8 +185,16 @@ Events Flow:
 3) According to the profile page of the teacher, according to the courses given in the course schedule of the teacher, he / she sends a request according to his wish.
 4) According to the request, the course can take or not.
 
+<a name="databasedes"/>
+
 # 4. DATABASE DESIGN
+
+<a name="exdata"/>
+
 ## 4.1. Exam Database
+
+<a name="tables"/>
+
 ### 4.1.1. Tables
 
 ### User Table
@@ -184,6 +214,8 @@ Events Flow:
 | loginStatus | bool |
 | ipAdress | string |
 
+<a name="purpose"/>
+
 ### Student Table
 
 | Attribute Name | Attribute Type |
@@ -199,6 +231,7 @@ Events Flow:
 | email | string |
 | registerDate | date |
 | studentScheduleId **(FK)** | int |
+
 
 ### Tutor Table
 
@@ -217,6 +250,7 @@ Events Flow:
 | registerDate | Date |
 | tutorScheduleId **(FK)** | int |
 
+
 ### Admin Table
 
 | Attribute Name | Attribute Type |
@@ -229,6 +263,7 @@ Events Flow:
 | adminPassword | string |
 | userPhone | int |
 | email | string |
+
 
 ### Lesson Table
 
@@ -280,17 +315,25 @@ Events Flow:
 | lessonID **(FK)** | int |
 | type | tinyInt |
 
+<a name="databasedia"/>
+
 ## 4.2. Database Diagram
 
 ![UML Database Diagram 2](https://user-images.githubusercontent.com/48491124/70830600-9f061d00-1e01-11ea-84ea-9a97dacb7624.png)
+
+<a name="activi"/>
 
 ## 4.3. Activity Diagram
 
 <img width="1077" alt="Ekran Resmi 2019-12-13 17 47 19" src="https://user-images.githubusercontent.com/48296116/70831417-957db480-1e03-11ea-8257-940711c1ac09.png">
 
+<a name="uml"/>
+
 ## 4.4. UML Class Diagram
 
 ![UML Class Diagram 3](https://user-images.githubusercontent.com/48491124/70816943-91409f80-1de1-11ea-9e37-6bee631146f8.png)
+
+<a name="interface"/>
 
 # 5. INTERFACE DESIGN
 
