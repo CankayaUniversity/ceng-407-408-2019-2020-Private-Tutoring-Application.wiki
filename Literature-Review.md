@@ -30,23 +30,9 @@ Schools in the state education system also use the services of private tutors. T
 Private tutoring is usually given at the student’s home, the tutor’s home, a private tuition centre or on study centers. Lessons are either face to face (sometimes called 'in person' tuition) or online.
 Online tuition is an increasingly popular option for tutoring children and adult students.
 
-# Videoconference 
-
-It is possible that private tutoring can be given by videoconference, not only face to face. When you wanted to take lessons that anyone teaches in your country or for some reasons if you are not avaible to go far away from house, videoconference is a good way to tutor.
-
-## What is Videoconference?
-
-Videoconferencing or videoconferencing is a telecommunications technology that allows simultaneous video and voice conversation with two or more locations.
-
-Face to face is like real conversation. For example, people who cannot attend a meeting can participate with a videoconferencing system. Both sides hear each other visually and audibly. All kinds of videoconferences can be used between students, teachers, soldiers, statesmen, etc. at all meetings.
-
-<p align="center">
-<img width="400" height="200" src="https://user-images.githubusercontent.com/48491124/68039796-f5018400-fcdd-11e9-9b68-d6e4fc1e5d39.jpg">
-</p>
-
 # Artifical Intelligence
 
-To recommend suitable lessons for users, we need to use artifical intelligence. So, what is it?
+To recommend suitable lessons for users, we could use artifical intelligence. So, what is it?
 
 Artificial intelligence is the ability of a computer or a computer-controlled robot to perform various activities in the same way as intelligent creatures. The acronym of artificial intelligence is AI, often used in computer science. Artificial intelligence studies generally focus on analyzing human thinking methods and developing similar artificial instructions.
 
@@ -104,10 +90,24 @@ Our application includes many topics such as artificial intelligence, online cha
 
 [5] File Sharing (QnapWorks), http://www.qnapworks.com/Features-File-Sharing.asp
 
-[6] Online Chat (Wikipedia), https://en.wikipedia.org/wiki/Online_chat
+[6] File Sharing on Computer Networks (Lifewire), https://www.lifewire.com/file-sharing-on-computer-networks-817371
 
-[7] Instant Messaging (Wikipedia), https://en.wikipedia.org/wiki/Instant_messaging
+[7] Online Chat (Wikipedia), https://en.wikipedia.org/wiki/Online_chat
 
-[8] ICQ, https://icq.com/
+[8] How Chat Rooms Work, https://computer.howstuffworks.com/internet/social-networking/information/chat-room.htm
 
-[9] Internet Relay Chat Protocol (IETF | Internet Engineering Task Force), https://tools.ietf.org/html/rfc1459
+[8] Instant Messaging (Wikipedia), https://en.wikipedia.org/wiki/Instant_messaging
+
+[9] ICQ, https://icq.com/
+
+[10] Internet Relay Chat Protocol (IETF | Internet Engineering Task Force), https://tools.ietf.org/html/rfc1459
+
+[11] 
+
+[12] 
+
+[13]
+
+[14]
+
+[15]
