@@ -168,6 +168,19 @@ There are no external communication interface requirements.
 
 ## 3.2.2 Use Case Diagram
 
+### Use Case:
+* Login
+* Register
+* Search
+* Edit
+* Add lesson
+* Contact
+* Send Request
+* Confirm
+
+
+
+
 ![Basic Use Case Diagram](https://user-images.githubusercontent.com/48491124/69375981-84d19700-0cba-11ea-9dfb-faf1a3906206.jpeg)
 
 <a name="arc"/>
