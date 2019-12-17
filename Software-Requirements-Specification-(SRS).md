@@ -1,4 +1,4 @@
-## Table of Contents  
+# Table of Contents  
 #### [1. INTRODUCTION](#intro)  
 * [1.1 Purpose](#purpose) 
 * [1.2 Vision Statement](#visionstatement)  
