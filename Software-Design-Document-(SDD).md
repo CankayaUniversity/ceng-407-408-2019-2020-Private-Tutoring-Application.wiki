@@ -88,22 +88,23 @@ We needed such a platform when we wanted to take private lessons from the course
 <a name="mssql"/>
 
 ## 2.1. MsSQL
-Ms – SQL is a relational web hosting database that is used to store website information. It is capable to update the data, and delete the records.
+MSSQL is a suite of database software published by Microsoft and used extensively within our enterprise.
 
 <a name="asp"/>
 
 ## 2.2. ASP.NET
-An open source, server-side web application framework which is a subset of the .NET Framework that focuses specifically on building the web application, websites, and web services.
+ASP.NET is an open-source server-side web application framework designed for web development to produce dynamic web pages developed by Microsoft to allow programmers to build dynamic web sites, applications and services. [2]
 
 <a name="c"/>
 
 ## 2.3. C#
-C# is an object-oriented programming language from Microsoft that aims to combine the computing power of C++
+C# is a general object-oriented programming (OOP) language for networking and Web development. C# is specified as a common language infrastructure (CLI) language.[3]
 
 <a name="html"/>
 
 ## 2.4. HTML CSS JS
-HTML is used to design contents. CSS is used to determine the style of the ASP.NET page. JavaScript is used for behavior such as a timer to provide security.
+
+HTML is the standard markup language for Web pages.[4] Cascading Style Sheets, or CSS, allow you to specify things like the font you want on your page, the size of your text, whether the page is to have 2 columns, whether your text is to be in bold or italics, and so on. In other words, it is the part that lets you control the appearance of your web page.[5] Javascript (JS) is a scripting languages, primarily used on the Web. It is used to enhance HTML pages and is commonly found embedded in HTML code. [6]
 
 <a name="sysarc"/>
 
@@ -342,3 +343,18 @@ Events Flow:
 ![main page](https://user-images.githubusercontent.com/56114847/70831921-de823880-1e04-11ea-82aa-0ffe17983800.PNG)
 
 ![profile](https://user-images.githubusercontent.com/56114847/70831923-df1acf00-1e04-11ea-9d4f-15e3c1a37276.PNG)
+
+
+# REFERENCES
+
+[1] https://www.atlantic.net/what-is-mssql/
+
+[2] https://en.wikipedia.org › wiki › ASP
+
+[3] https://www.techopedia.com/definition/26272/c-sharp
+
+[4] https://www.w3schools.com/html/default.asp
+
+[5] https://www.thesitewizard.com/html-tutorial/what-is-html.shtml
+
+[6] https://www.techopedia.com/definition/3929/javascript-js
