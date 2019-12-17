@@ -83,7 +83,7 @@ We needed such a platform when we wanted to take private lessons from the course
 
 <a name="deployment"/>
 
-# 2. DEPLOYMENT DIAGRAM
+# 2. PLATFORMS TO BE USED
 
 <a name="mssql"/>
 
@@ -349,7 +349,7 @@ Events Flow:
 
 [1] https://www.atlantic.net/what-is-mssql/
 
-[2] https://en.wikipedia.org › wiki › ASP
+[2] https://en.wikipedia.org
 
 [3] https://www.techopedia.com/definition/26272/c-sharp
 
