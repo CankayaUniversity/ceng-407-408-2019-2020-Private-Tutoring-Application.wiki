@@ -180,10 +180,32 @@ There are no external communication interface requirements.
 
 
 
+### Diagram:
 
 ![Basic Use Case Diagram](https://user-images.githubusercontent.com/48491124/69375981-84d19700-0cba-11ea-9dfb-faf1a3906206.jpeg)
 
 <a name="arc"/>
+
+### Brief Description:
+The use case diagram diagram is shown above. The user can log in when he opens the website. If you do not have an account you can register using the register button. After login, you can search for a course or instructor in the search section. The teacher or student can edit his profile or syllabus using the edit button. The teacher sends the request that he wants to add this course to his / her admittance by entering the information of the course he wants to add with the add lesson button. If admin approves, that course opens. Persons who wish to take or give the course can communicate with each other in the contact section. The student can send a request to the teacher about the course he / she wants to take. If the teacher approves the course, the person can take the course.
+
+### Initial Step-By-Step Description:
+
+1) If the user has an account, he can login to the website by clicking the login button after entering their information. The website will search the database for the password and username matching and confirm whether the user has typed the password correctly. If the password is entered incorrectly, there will be no user password match in the database. Therefore, the user will not be able to login. A notification is sent to the user.
+
+2) If the user does not have an account before, he can create an account by using register button. On the opened page the user has to fill in all the information.
+
+3) The user logging in to the site makes a search by entering the required information in the search button section of the course or a specific teacher he / she wants to take.
+
+4) Users can update their personal information or delete, add, etc. in the syllabus. uses the edit button to perform actions.
+
+5) The database contains information indicating that the user is a teacher or a student. When the teacher ID is determined from the database, the homepage that comes after the login page has the add button for the teachers only on the profile page. By clicking the Add button, the user fills in the requested information on the opened page. As soon as the submit button is clicked, admine goes to the request that he / she wants to open the course. If admin approves the course, it opens.
+
+6) Users communicate with each other to exchange information and communicate.
+
+7) Users send a request for taking courses to the instructor at appropriate times according to the courses given by the instructor in the profile of the instructor. It also assigns requests by accessing the desired courses or teachers by using the search button.
+
+8) Admin or instructor approves or rejects incoming requests.
 
 ## 4. ARCHITECTURE
 
