@@ -8,7 +8,7 @@
 * [1.4. Overview of Document](#overview)
 * [1.5. Motivation](#motivation)
 
-#### [2. DEPLOYMENT DIAGRAM](#deployment)
+#### [2. PLATFORMS TO BE USED](#deployment)
 
 * [2.1. MsSQL](#mssql)
 * [2.2. ASP.NET](#asp)
