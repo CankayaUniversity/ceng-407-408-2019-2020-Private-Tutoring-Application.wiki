@@ -17,6 +17,7 @@
 * [3.2 Functional Requirements](#funcreq)
 * [3.2.1 Product Functions](#productfunctions)
 * [3.2.2 Use Case Diagram](#usecasedia)
+* [3.2.3 Activity Diagram](#actdia)
 
 #### [4. ARCHITECTURE](#arc) 
 
@@ -179,12 +180,10 @@ There are no external communication interface requirements.
 * Confirm
 
 
-
 ### Diagram:
 
 ![Basic Use Case Diagram](https://user-images.githubusercontent.com/48491124/69375981-84d19700-0cba-11ea-9dfb-faf1a3906206.jpeg)
 
-<a name="arc"/>
 
 ### Brief Description:
 The use case diagram diagram is shown above. The user can log in when he opens the website. If you do not have an account you can register using the register button. After login, you can search for a course or instructor in the search section. The teacher or student can edit his profile or syllabus using the edit button. The teacher sends the request that he wants to add this course to his / her admittance by entering the information of the course he wants to add with the add lesson button. If admin approves, that course opens. Persons who wish to take or give the course can communicate with each other in the contact section. The student can send a request to the teacher about the course he / she wants to take. If the teacher approves the course, the person can take the course.
@@ -206,6 +205,14 @@ The use case diagram diagram is shown above. The user can log in when he opens t
 7) Users send a request for taking courses to the instructor at appropriate times according to the courses given by the instructor in the profile of the instructor. It also assigns requests by accessing the desired courses or teachers by using the search button.
 
 8) Admin or instructor approves or rejects incoming requests.
+
+<a name="actdia"/>
+
+## 3.2.3 Activity Diagram
+
+<img width="1077" alt="Ekran Resmi 2019-12-13 17 47 19" src="https://user-images.githubusercontent.com/48296116/70831417-957db480-1e03-11ea-8257-940711c1ac09.png">
+
+<a name="arc"/>
 
 ## 4. ARCHITECTURE
 
