@@ -364,11 +364,26 @@ Events Flow:
 
 # 5. INTERFACE DESIGN
 
-![create course](https://user-images.githubusercontent.com/56114847/70831919-de823880-1e04-11ea-91ab-4e5b23ec02c0.PNG)
+## 5.1. Login/Register Page
 
-![main page](https://user-images.githubusercontent.com/56114847/70831921-de823880-1e04-11ea-82aa-0ffe17983800.PNG)
+![login](https://user-images.githubusercontent.com/56114847/71167782-65506e80-2266-11ea-93e4-0b4d463bc03a.jpg)
 
-![profile](https://user-images.githubusercontent.com/56114847/70831923-df1acf00-1e04-11ea-9d4f-15e3c1a37276.PNG)
+## 5.2. Main Page After Login
+
+![AFTER LOGİN](https://user-images.githubusercontent.com/56114847/71167961-c37d5180-2266-11ea-9923-64a31608a67d.jpg)
+
+## 5.3. Teacher Profile Page
+
+![profile](https://user-images.githubusercontent.com/56114847/71168035-f293c300-2266-11ea-8e33-bebc70d023a8.PNG)
+
+## 5.4. Course/Teacher Search Page
+
+![search](https://user-images.githubusercontent.com/56114847/71168131-1c4cea00-2267-11ea-8c0b-bf650dfba27b.png)
+
+## 5.5. Create Course Page
+![create course](https://user-images.githubusercontent.com/56114847/71168210-41d9f380-2267-11ea-8ab6-985258c839ff.PNG)
+
+
 
 <a name="ref"/>
 
