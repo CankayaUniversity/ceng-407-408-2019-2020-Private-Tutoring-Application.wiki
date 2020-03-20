@@ -259,6 +259,7 @@ Here list all the related test cases for this feature.
 ![10](https://user-images.githubusercontent.com/48491124/77188031-6b185300-6ae6-11ea-8ff1-2ecd7377a544.PNG)
 
 <a name="g8"/>
+
 ### 5.8. GUI.EVENT_DETAILS.LNK
 
 ![11](https://user-images.githubusercontent.com/48491124/77188039-6eabda00-6ae6-11ea-826c-ba6860f0ca34.PNG)
