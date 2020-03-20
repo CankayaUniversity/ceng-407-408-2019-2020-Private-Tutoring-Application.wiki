@@ -101,7 +101,49 @@ When the user select the teacher he/she click the teachers profile then the page
 
 Here list all the related test cases for this feature. 
 
-![testcases](https://user-images.githubusercontent.com/48491124/77181418-559e2b80-6adc-11ea-9f77-1a0d28a56216.png)
-
+![testcases](https://user-images.githubusercontent.com/48491124/77184683-2fc75580-6ae1-11ea-85c6-e05218d16127.png)
 ## 5. Detailed Test Cases 
 
+### 5.1. GUI.LOGIN.BTN
+
+![4](https://user-images.githubusercontent.com/48491124/77187911-3efcd200-6ae6-11ea-8e35-1bd2af4998c1.PNG)
+
+### 5.2. GUI.REGISTER.BTN
+
+![5](https://user-images.githubusercontent.com/48491124/77187972-59cf4680-6ae6-11ea-93ea-cdeddbd45753.PNG)
+
+### 5.3. GUI.SEARCH_LESSON.LNK
+
+![6](https://user-images.githubusercontent.com/48491124/77187982-5c31a080-6ae6-11ea-9617-3ba6a9d7a16c.PNG)
+
+### 5.4. GUI.VIEW_SCHEDULE.LNK
+
+![7](https://user-images.githubusercontent.com/48491124/77187987-5e93fa80-6ae6-11ea-8ea6-bd4e15b147a2.PNG)
+
+### 5.5. GUI.EDIT_SCHEDULE.LNK
+
+![8](https://user-images.githubusercontent.com/48491124/77187992-60f65480-6ae6-11ea-8cb8-df9cd9cd142d.PNG)
+
+### 5.6. GUI.CREATE_COURSE.LNK
+
+![9](https://user-images.githubusercontent.com/48491124/77188003-6358ae80-6ae6-11ea-862a-fecac63cf467.PNG)
+
+### 5.7. GUI.COURSE_DETAILS.LNK
+
+![10](https://user-images.githubusercontent.com/48491124/77188031-6b185300-6ae6-11ea-8ff1-2ecd7377a544.PNG)
+
+### 5.8. GUI.EVENT_DETAILS.LNK
+
+![11](https://user-images.githubusercontent.com/48491124/77188039-6eabda00-6ae6-11ea-826c-ba6860f0ca34.PNG)
+
+### 5.9. GUI.CONTACT.LNK
+
+![12](https://user-images.githubusercontent.com/48491124/77188050-710e3400-6ae6-11ea-84d8-475dcff58730.PNG)
+
+### 5.10. GUI.NOTICE.LNK
+
+![13](https://user-images.githubusercontent.com/48491124/77188059-74092480-6ae6-11ea-884a-e6b17eb343e5.PNG)
+
+### 5.11. GUI.TEACHER_PROFILE.LNK
+
+![14](https://user-images.githubusercontent.com/48491124/77188069-79ff0580-6ae6-11ea-8069-b65101521ebb.PNG)
