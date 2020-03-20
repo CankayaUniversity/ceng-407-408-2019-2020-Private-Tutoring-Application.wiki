@@ -1,3 +1,33 @@
+## Table of Contents
+
+#### [1. Introduction](#intro)  
+
+* [1.1. Version Control](#version)
+* [1.2. Overview](#overview)
+* [1.3. Scope](#scope)
+* [1.4. Terminology](#terminology)
+
+#### [2. Features To Be Tested](#feat)
+ 
+* [2.1. Accuracy of The Data Flow](#acc)
+* [2.2. Filtering](#filt)
+* [2.3. Schedule](#sce)
+* [2.4. Graphical User Interface (GUI)](#gui)
+
+#### [3. Item Pass/Fail Criteria](#passfail) 
+
+* [3.1. Exit Criteria](#exit)
+
+#### [4. Test Design Specifications](#tds)
+ 
+* [4.1. Graphical User Interface (GUI)](#guii)
+* * [4.1.1. Subfeatures To Be Tested](#sub)
+* * * [4.1.1.1. Login Button (GUI.LOGIN.BTN)](#f1)
+* * * [4.1.1.1. Login Button (GUI.LOGIN.BTN)](#f1)
+* * * [4.1.1.1. Login Button (GUI.LOGIN.BTN)](#f1)
+* * * [4.1.1.1. Login Button (GUI.LOGIN.BTN)](#f1)
+
+
 ## 1. Introduction
 ### 1.1. Version Control
 
@@ -75,7 +105,7 @@ The user clicks the selected course on the curriculum; can postpone, cancel, add
 
 ##### 4.1.1.6. Create Course Link (GUI.CREATE_COURSE.LNK)
 
-Teachers registered in the system can create a new courese by determining the information of the course and the time interval on the curriculum.
+Teachers registered in the system can create a new course by determining the information of the course and the time interval on the curriculum.
 
 ##### 4.1.1.7. Course Details Link (GUI.COURSE_DETAILS.LNK)
 
@@ -126,7 +156,7 @@ Here list all the related test cases for this feature.
 
 ### 5.6. GUI.CREATE_COURSE.LNK
 
-![9](https://user-images.githubusercontent.com/48491124/77188003-6358ae80-6ae6-11ea-862a-fecac63cf467.PNG)
+![9](https://user-images.githubusercontent.com/48491124/77189664-fabf0100-6ae8-11ea-933c-d4ff0707cb42.PNG)
 
 ### 5.7. GUI.COURSE_DETAILS.LNK
 
@@ -147,3 +177,9 @@ Here list all the related test cases for this feature.
 ### 5.11. GUI.TEACHER_PROFILE.LNK
 
 ![14](https://user-images.githubusercontent.com/48491124/77188069-79ff0580-6ae6-11ea-8069-b65101521ebb.PNG)
+
+## 6. References
+
+[1] "Software Requirements Specification," [Online], Avaible: https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Private-Tutoring-Application/wiki/Software-Requirements-Specification-(SRS)
+
+[2]"Software Design Document," [Online], Avaible: https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Private-Tutoring-Application/wiki/Software-Design-Document-(SDD)
