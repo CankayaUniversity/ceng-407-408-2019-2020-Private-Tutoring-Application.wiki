@@ -56,3 +56,52 @@ In project, graphical user interface components are used. GUI section consists o
 ##### 4.1.1.1. Login Button (GUI.LOGIN.BTN)
 
 The data entered by the user to login to the site must be verified and must connect the user to the system.
+
+##### 4.1.1.2. Register Button (GUI.REGISTER.BTN)
+
+The data entered by the user to register on the site should be added to the database.
+
+##### 4.1.1.3. Search Lesson Link (GUI.SEARCH_LESSON.LNK)
+
+The user enters the course criteria and the system shows the search results that meet the criteria to the user.
+
+##### 4.1.1.4. View Schedule Link (GUI.VIEW_SCHEDULE.LNK)
+
+It shows the lessons the user takes in the system on the curriculum.
+
+##### 4.1.1.5. Edit Schedule Link (GUI.EDIT_SCHEDULE.LNK)
+
+The user clicks the selected course on the curriculum; can postpone, cancel, add notes to that course.
+
+##### 4.1.1.6. Create Course Link (GUI.CREATE_COURSE.LNK)
+
+Teachers registered in the system can create a new courese by determining the information of the course and the time interval on the curriculum.
+
+##### 4.1.1.7. Course Details Link (GUI.COURSE_DETAILS.LNK)
+
+The user sees the details of the course that he chose from the results from the course search.
+
+##### 4.1.1.8. Event Details Link (GUI.EVENT_DETAILS.LNK)
+
+All details of the event selected by the user are displayed (date, location, etc.).
+
+##### 4.1.1.9. Contact Link (GUI.CONTACT.LNK)
+
+The user writes his message in the textbox and s/he transmits it to the system.
+
+##### 4.1.1.10. Nodification Link (GUI.NOTICE.LNK)
+
+The user's notifications are listed and the user can select one and review the details.
+
+##### 4.1.1.11. Teacher Profile Link (GUI.TEACHER_PROFILE.LNK)
+
+When the user select the teacher he/she click the teachers profile then the page shows the detailed information about the teacher.
+
+#### 4.1.2. Test Cases
+
+Here list all the related test cases for this feature. 
+
+![testcases](https://user-images.githubusercontent.com/48491124/77181418-559e2b80-6adc-11ea-9f77-1a0d28a56216.png)
+
+## 5. Detailed Test Cases 
+
