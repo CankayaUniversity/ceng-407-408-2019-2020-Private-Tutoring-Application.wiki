@@ -52,3 +52,7 @@ In project, graphical user interface components are used. GUI section consists o
 ### 4.1. Graphical User Interface (GUI)
 
 #### 4.1.1. Subfeatures To Be Tested 
+
+##### 4.1.1.1. Login Button (GUI.LOGIN.BTN)
+
+The data entered by the user to login to the site must be verified and must connect the user to the system.
