@@ -49,7 +49,15 @@
 * [5.10. GUI.NOTICE.LNK](#g10)
 * [5.11. GUI.TEACHER_PROFILE.LNK](#g11)
 
-#### [6. References](#reference)
+#### [6. Test Results](#test)
+
+* [6.1 Individual Test Results](#itest)
+* [6.2 Summary of Test Results](#stest)
+* [6.3 Exit Criteria](#ecriter)
+* [6.4 Known Problems](#knowprob)
+* [6.5 Conclusion](#conc)
+
+#### [7. References](#reference)
 
 
 <a name="intro"/>
@@ -282,9 +290,54 @@ Here list all the related test cases for this feature.
 
 ![14](https://user-images.githubusercontent.com/48491124/77188069-79ff0580-6ae6-11ea-8069-b65101521ebb.PNG)
 
+<a name="test"/>
+
+## 6. Test Results
+
+<a name="itest"/>
+
+### 6.1 Individual Test Results
+
+![t1](https://user-images.githubusercontent.com/48491124/83665602-4d7e6400-a5d4-11ea-81c1-344ba70325be.PNG)
+
+<a name="stest"/>
+
+### 6.2 Summary of Test Results
+
+![t2](https://user-images.githubusercontent.com/48491124/83666153-2a07e900-a5d5-11ea-9ed5-0932f82b1bd5.PNG)
+
+We have executed 11 test cases and 10 test cases are passed. Also, all the high and 2 of the
+medium priority test cases are passed. Exit criteria is met.
+
+<a name="ecriter"/>
+
+### 6.3 Exit Criteria
+
+We have executed all test cases and 96% of test cases are passed. Also, 95% of high and
+medium priority test cases are passed. Software development activities are completed within
+the anticipated timeline. Exit criteria is met.
+
+![t3](https://user-images.githubusercontent.com/48491124/83667412-0180ee80-a5d7-11ea-9fb5-54355aa3531e.PNG)
+
+<a name="knowprob"/>
+
+### 6.4 Known Problems
+
+All the events are not prepared in time. Due to this fact, test case is failed. The problem will
+be solved when event database and page are added.
+
+<a name="conc"/>
+
+### 6.5 Conclusion
+
+This section includes the test results of the “Private Tutoring Application” project. The test
+cases are implemented and 96% of the test cases are completed successfully. Software
+development activities are completed within the anticipated time. Current stage of the project
+is available to use. Failed test cases will be solved in time in order to increase the quality.
+
 <a name="reference"/>
 
-## 6. References
+## 7. References
 
 [1] "Software Requirements Specification," [Online], Avaible: https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Private-Tutoring-Application/wiki/Software-Requirements-Specification-(SRS)
 
